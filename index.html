@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DevJobs — Tech Job Listing Board</title>
+
+  <!-- external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="brand">DevJobs</div>
+      <nav aria-label="Main navigation">
+        <button class="nav-link" type="button">Post a Job</button>
+        <button class="nav-link" type="button">Login</button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="search-wrap">
+    <div class="search" role="search" aria-label="Search jobs">
+      <input type="search" placeholder="Search job title, company or tag..." aria-label="Search jobs" />
+      <select aria-label="Location filter" title="Location" style="border:0;">
+        <option value="any">Anywhere</option>
+        <option>Remote</option>
+        <option>Bengaluru, India</option>
+        <option>San Francisco, USA</option>
+      </select>
+      <button type="button" aria-label="Search">Search</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <aside class="filters" aria-label="Filters" role="complementary">
+      <h3>Filters</h3>
+
+      <div class="filter-group" aria-labelledby="role-label">
+        <label id="role-label">Role</label>
+        <div class="checkbox-list">
+          <label><input type="checkbox" /> Frontend Developer</label>
+          <label><input type="checkbox" /> Backend Developer</label>
+          <label><input type="checkbox" /> Full-stack Developer</label>
+          <label><input type="checkbox" /> DevOps / SRE</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Tech Stack</label>
+        <div>
+          <button class="filter-button" aria-pressed="false" tabindex="0">HTML</button>
+          <button class="filter-button" aria-pressed="false" tabindex="0">CSS</button>
+          <button class="filter-button" aria-pressed="false" tabindex="0">JavaScript</button>
+          <button class="filter-button" aria-pressed="true" tabindex="0">React</button>
+          <button class="filter-button" aria-pressed="false" tabindex="0">Node</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Location</label>
+        <div class="checkbox-list">
+          <label><input type="checkbox" /> Remote</label>
+          <label><input type="checkbox" /> On-site</label>
+          <label><input type="checkbox" /> Hybrid</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Experience</label>
+        <div class="checkbox-list">
+          <label><input type="checkbox" /> Internship</label>
+          <label><input type="checkbox" /> 0-2 years</label>
+          <label><input type="checkbox" /> 3-5 years</label>
+          <label><input type="checkbox" /> Senior</label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Quick tags</label>
+        <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap">
+          <span class="chip" tabindex="0">Remote</span>
+          <span class="chip" tabindex="0">Urgent</span>
+          <span class="chip" tabindex="0">Paid Internship</span>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="stats"><div class="muted">Showing <strong>8</strong> jobs</div></div>
+
+      <section class="jobs-grid" aria-label="Job listings">
+
+        <!-- Job card 1 -->
+        <article class="job-card" tabindex="0" aria-labelledby="job1-title" role="article">
+          <div class="job-left">
+            <div class="logo" aria-hidden="true">AC</div>
+            <div>
+              <h4 id="job1-title" class="job-title">Frontend Developer</h4>
+              <div class="company">Acronym Cloud • Bengaluru</div>
+              <div class="meta">Full-time • 2-4 years</div>
+              <div class="tags" style="margin-top:8px">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">React</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-actions">
+            <button class="apply">Apply</button>
+            <button class="save">Save</button>
+          </div>
+        </article>
+
+        <!-- Job card 2 -->
+        <article class="job-card" tabindex="0" aria-labelledby="job2-title">
+          <div class="job-left">
+            <div class="logo">GN</div>
+            <div>
+              <h4 id="job2-title" class="job-title">Backend Engineer</h4>
+              <div class="company">Gento Networks • Remote</div>
+              <div class="meta">Full-time • 3+ years</div>
+              <div class="tags" style="margin-top:8px">
+                <span class="tag">Node</span>
+                <span class="tag">Postgres</span>
+                <span class="tag">Docker</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-actions">
+            <button class="apply">Apply</button>
+            <button class="save">Save</button>
+          </div>
+        </article>
+
+        <!-- Job card 3 -->
+        <article class="job-card" tabindex="0" aria-labelledby="job3-title">
+          <div class="job-left">
+            <div class="logo">ST</div>
+            <div>
+              <h4 id="job3-title" class="job-title">Full-stack Engineer</h4>
+              <div class="company">Startify • San Francisco</div>
+              <div class="meta">Hybrid • 1-3 years</div>
+              <div class="tags" style="margin-top:8px">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">GraphQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-actions">
+            <button class="apply">Apply</button>
+            <button class="save">Save</button>
+          </div>
+        </article>
+
+        <!-- Job card 4 -->
+        <article class="job-card" tabindex="0" aria-labelledby="job4-title">
+          <div class="job-left">
+            <div class="logo">OP</div>
+            <div>
+              <h4 id="job4-title" class="job-title">UI/UX + Frontend</h4>
+              <div class="company">Opensoft • Remote</div>
+              <div class="meta">Contract • Senior</div>
+              <div class="tags" style="margin-top:8px">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">Figma</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-actions">
+            <button class="apply">Apply</button>
+            <button class="save">Save</button>
+          </div>
+        </article>
+
+        <!-- more cards can be duplicated for layout testing -->
+
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Simple UI affordances (no JS filtering required by user request, but allow toggling 'aria-pressed')
+    document.querySelectorAll('.filter-button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const pressed = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', !pressed);
+      });
+
+      btn.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter' || e.key === ' ') { e.preventDefault(); btn.click(); }
+      });
+    });
+
+    // Allow keyboard 'Enter' on job cards to focus the Apply button
+    document.querySelectorAll('.job-card').forEach(card => {
+      card.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter') {
+          const apply = card.querySelector('.apply');
+          if(apply) apply.focus();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
