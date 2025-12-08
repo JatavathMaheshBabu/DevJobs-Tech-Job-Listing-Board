@@ -7,7 +7,7 @@ This project simulates a job portal where users can browse and filter jobs by ro
 
 ## 🖥️ Live Demo  
 🔗 **Vercel Deployment:** *Add your deployed URL here*  
-Example: https://devjobs-job-board.vercel.app
+Example: https://devjobs-tech-job-listing-board.vercel.app/
 
 ---
 
